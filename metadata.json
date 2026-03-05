@@ -1,0 +1,5 @@
+{
+  "name": "Auto Sales",
+  "description": "A professional automated calling list manager with Excel/CSV import, call sequence simulation, search functionality, and contact editing. Built for mobile and desktop.",
+  "requestFramePermissions": ["storage"]
+}
